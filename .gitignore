@@ -1,0 +1,10 @@
+.venv/
+.vscode/
+human-face-emotions/
+trained_models/
+First Assignment.pdf
+kaggle.json
+ml_assignment_light.ipynb
+ml_assignment.ipynb
+report_new.tex
+human-face-emotions.zip
